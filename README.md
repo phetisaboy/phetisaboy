@@ -1,15 +1,15 @@
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/07a5fdbe-2afc-4db7-82ae-e4e8bdc9fa30" width="100%" alt="PHETBOY GitHub Banner">
 </p>
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:123047,100:087E8B&height=200&section=header&text=PHETBOY&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=OFFENSIVE%20SECURITY%20%C3%97%20AI%20SECURITY&descSize=17&descAlignY=60" width="100%" alt="PHETBOY header" />
+# PHETBOY
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1300&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+practical+security+tools;Exploring+web+application+security;Developing+AI-assisted+security+solutions;Learning+by+building+and+practising" alt="Typing animation" />
-</a>
+**Offensive Security × AI Security**
 
-<br/>
+*Learning • Building • Researching • Securing*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=phetisaboy&label=Profile%20Views&color=087E8B&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/phetisaboy?label=Followers&style=flat-square&color=087E8B)
@@ -18,40 +18,42 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm **Aboderin Semilore Gold**, also known as **PHETBOY** — a Cybersecurity undergraduate at the Federal University of Technology, Akure (FUTA).
+I'm **Aboderin Semilore Gold**, known as **PHETBOY**, a Cybersecurity undergraduate at the Federal University of Technology, Akure (FUTA).
 
-I'm focused on offensive security and AI security, with a particular interest in web application security, penetration testing, security automation, and AI-assisted security engineering.
+My interests lie in **offensive security, web application security, penetration testing, and AI security**.
 
-I believe in learning through building, experimenting in authorised environments, and documenting practical progress.
+I focus on developing practical skills through hands-on labs, authorised security research, and building tools that address real security challenges.
 
-My goal is to develop useful security tools, strengthen my technical skills, and contribute to the cybersecurity community.
+My approach is simple: **learn by building, practise responsibly, and document the process.**
 
-## 🎯 Current Focus
+## Current Focus
 
-- 🔐 Web application security and penetration testing
-- 🧪 Vulnerability research and authorised security testing
-- 🤖 AI security and AI-assisted security engineering
-- 🛠️ Security tooling and automation
-- 📚 Practical labs, CTFs, and continuous learning
+- Web application security and penetration testing
+- Vulnerability research and security testing
+- AI and LLM security
+- Security automation and tool development
+- Practical cybersecurity labs and CTFs
 
-## 🚀 Featured Project
+## Featured Project
 
-### PROBEFORGE — AI Security Copilot
+### PROBEFORGE
+**AI-Assisted Security Assessment Platform**
 
-An integrated security workspace I'm developing to support authorised security assessments, bug bounty research, practical labs, and AI-assisted security workflows.
+I'm developing PROBEFORGE as an integrated workspace for authorised security testing and practical security research.
 
-**Development focus:**
-- Red-team assessment workspace
+Key development areas:
+
+- Red Team Assessment workspace
 - AI Pentest Agent with authorisation and approval controls
-- Bug bounty research workspace
-- CTF Arena and practical learning
-- Security findings and evidence management
+- Bug Bounty Research workspace
+- CTF Arena and Linux Lab
+- Findings, evidence and reporting
 
-**Repository:** [PROBEFORGE](https://github.com/phetisaboy/probeforge)
+[Explore PROBEFORGE →](https://github.com/phetisaboy/probeforge)
 
-## 🧰 Technologies & Tools
+## Technologies & Tools
 
 <div align="center">
 
@@ -67,35 +69,32 @@ An integrated security workspace I'm developing to support authorised security a
 
 </div>
 
-## 🎓 Certification
+## Certification
 
-- Google Cybersecurity Professional Certificate — Completed
+- Google Cybersecurity Professional Certificate — **Completed**
 
-## 🗺️ Learning & Development Roadmap
+## Learning Roadmap
 
-### Offensive Security
+**Offensive Security**
 - [ ] Strengthen networking and Linux fundamentals
-- [ ] Deepen Python scripting for security
+- [ ] Advance Python scripting for security
 - [ ] Study OWASP web application vulnerabilities
 - [ ] Complete PortSwigger Web Security Academy labs
 - [ ] Develop practical Burp Suite skills
-- [ ] Work towards Burp Suite Certified Practitioner (BSCP)
-- [ ] Progress towards eJPT and OSCP
+- [ ] Work towards BSCP and eJPT
 
-### AI Security
+**AI Security**
 - [ ] Study AI and LLM security fundamentals
 - [ ] Explore prompt injection and related vulnerabilities
 - [ ] Study OWASP Top 10 for LLM Applications
 - [ ] Build AI security testing utilities
-- [ ] Develop practical AI-assisted security workflows
 
-### Engineering & Research
+**Security Engineering**
 - [ ] Continue developing PROBEFORGE
-- [ ] Build and document security tools
-- [ ] Publish technical research and lab write-ups
+- [ ] Publish technical write-ups and lab research
 - [ ] Contribute to open-source security projects
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -105,7 +104,7 @@ An integrated security workspace I'm developing to support authorised security a
 
 </div>
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <div align="center">
 
@@ -116,5 +115,3 @@ An integrated security workspace I'm developing to support authorised security a
 *Learning. Building. Researching. Improving.*
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087E8B,100:080D1B&height=100&section=footer" width="100%" alt="Footer" />
