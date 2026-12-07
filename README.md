@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/07a5fdbe-2afc-4db7-82ae-e4e8bdc9fa30" width="100%" alt="PHETBOY GitHub Banner">
+</p>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:123047,100:087E8B&height=200&section=header&text=PHETBOY&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=OFFENSIVE%20SECURITY%20%C3%97%20AI%20SECURITY&descSize=17&descAlignY=60" width="100%" alt="PHETBOY header" />
