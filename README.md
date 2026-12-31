@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/07a5fdbe-2afc-4db7-82ae-e4e8bdc9fa30" width="100%" alt="PHETBOY Banner">
+ 
 </p>
 
 <div align="center">
